@@ -14,18 +14,11 @@ public:
         std::cout << "-> Web Backend: Laravel (SaaS & API Architecture)" << std::endl;
         std::cout << "-> Systems & Visuals: Graphics Programming, Low-level scripting" << std::endl;
     }
-
-    void getCurrentFocus() {
-        std::cout << "-> Architecting and scaling robust web applications using Laravel." << std::endl;
-        std::cout << "-> Diving deep into C/C++ for high-performance graphics rendering." << std::endl;
-        std::cout << "-> Writing clean, explicit code from the backend all the way down to the metal." << std::endl;
-    }
 };
 
 int main() {
     Developer me;
     me.getSkills();
-    me.getCurrentFocus();
     return 0;
 }
 
