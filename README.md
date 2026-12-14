@@ -26,14 +26,6 @@ int main() {
 
 ---
 
-### 🔨 What I'm working on
-
-- 🦀 **Low-level systems in Rust & C**: filesystem drivers and Windows-compatibility tooling for Apple silicon macOS
-- 📡 **Streaming infrastructure**: self-hosted IPTV/streaming platforms and playlist APIs
-- 🧑‍💻 **[Skilio](https://github.com/Skilio-org/Skilio)**: a full-stack freelancer marketplace (TypeScript)
-
----
-
 ### 🚀 My Tech Arsenal
 
 <p align="center">
